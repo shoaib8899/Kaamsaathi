@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {forecast} from './src/forecast.js';
+const now=Date.UTC(2026,11,28,12);
+assert.equal(forecast([],false,now).future,undefined);
+const rows=Array.from({length:42},(_,i)=>({created_at:new Date(now-(i+1)*86400000).toISOString().slice(0,19).replace("T"," ")}));
+assert.equal(forecast(rows.slice(0,2),false,now).future,undefined);
+const result=forecast(rows,false,now);
+assert.equal(result.mae,0);
+assert.deepEqual(result.future.map(x=>x.value),Array(7).fill(1));
+assert.equal(result.future[6].date,"2027-01-03");
+assert.equal(forecast([{created_at:"2026-12-27 18:30:00"}],false,now).active,0);
+assert.equal(forecast([],true,now).future.length,7);
+console.log("Forecast checks passed");

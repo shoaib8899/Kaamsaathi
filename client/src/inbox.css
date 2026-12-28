@@ -1,0 +1,11 @@
+.ksbell,.ksinbox button{background:white;color:#095b53;border:1px solid #cbdedb;border-radius:12px;padding:9px;cursor:pointer;font-weight:600}
+.ksbell{position:relative;display:grid;place-items:center}
+.ksbell b{position:absolute;right:-6px;top:-6px;background:#b63626;color:white;border-radius:20px;font-size:11px;padding:2px 5px}
+dialog.ksinbox{margin:auto;width:min(410px,94vw);max-height:75dvh;overflow:auto;padding:0;border:none;border-radius:18px;color:#183632;text-align:left;white-space:normal}
+.ksinbox::backdrop{background:#09242666}
+.ksinbox>div{display:flex;align-items:center;justify-content:space-between;position:sticky;background:white;top:0;padding:14px}
+.ksinbox>div:last-child{top:auto;bottom:0}
+.ksinbox article,.ksinbox p{padding:14px 18px;border-top:1px solid #ddeae7;overflow-wrap:anywhere;font-size:14px}
+.ksinbox article.unread{background:#edf9f5;border-left:3px solid #008674;font-weight:600}
+.ksinbox small{display:block;color:#506962;margin-top:6px}
+.ksinbox button:disabled{opacity:.5}

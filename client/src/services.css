@@ -1,0 +1,19 @@
+.panel10{background:white;border:1px solid #dce7e2;border-radius:20px;padding:24px;overflow-wrap:anywhere}
+.panel10 article{padding:18px 0;border-top:1px solid #dce7e2}
+.panel10 p{margin:12px 0;line-height:1.5}
+.stats10,.tabs10{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.stats10 div{flex:1;padding:20px;border-radius:14px;background:#e8f6ef;color:#184839}
+.stats10 strong,.code10{display:block;font-size:26px;margin-top:10px}
+.code10{letter-spacing:5px}
+.tabs10 button{background:#eef5f0;border:none;color:#154439;border-radius:16px;padding:9px 12px;cursor:pointer}
+.tabs10 [aria-pressed=true]{background:#145440;color:white}
+.work10 ol{list-style:none;padding:0;color:#64756e}
+.work10 li{padding:8px 0}
+.work10 .done10{color:#14634d;font-weight:700}
+.work10 button.primary{display:block;width:100%}
+.thread10{max-height:32vh;overflow:auto;margin-bottom:12px}
+.thread10 p{background:#f2f5f3;padding:10px;border-radius:12px;margin:6px 18px 6px 0}
+.thread10 .mine10{background:#d9f5e3;margin:6px 0 6px 18px}
+.thread10 small{display:block}
+.sidebar nav{flex-wrap:wrap}
+@media(max-width:760px){.sidebar nav{display:flex;gap:4px}.sidebar nav .side-link{flex:1 1 28%;width:auto}}

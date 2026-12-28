@@ -1,0 +1,19 @@
+.discover{margin:14px 0 20px;background:#fff;padding:18px;border:1px solid #dfebe5;border-radius:18px;color:#315749}
+.drow,.photo9{display:flex;gap:12px;align-items:end;flex-wrap:wrap}
+.drow label{font-size:13px;font-weight:600;flex:1;min-width:125px}
+.drow select,.drow button,.v9link{display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid #cddfd8;color:#154e40;background:#f5faf7;padding:10px;border-radius:10px;height:43px;font:inherit;cursor:pointer}
+.drow select{width:100%;margin-top:6px}
+.drow [aria-pressed=true]{background:#155344;color:white}
+.discover small{display:block;margin-top:13px;line-height:1.5}
+.portrait9{width:64px;height:64px;object-fit:cover;border-radius:50%}
+.photo9 label{min-width:0;flex:1}
+.pop9{margin:auto;width:min(92vw,460px);max-height:85dvh;padding:28px;border:none;border-radius:22px;color:#153d32;overflow-wrap:anywhere}
+.pop9::backdrop{background:#092b2480}
+.pop9 p,.pop9 h2,.pop9 .primary{margin:15px 0;line-height:1.5}
+.exit9{float:right;font-size:24px;border:0;background:#edf7f2;border-radius:50%;width:36px;cursor:pointer}
+.worker-grid .worker-card{gap:10px;padding:20px;min-height:0;overflow-wrap:anywhere}
+.worker-grid .worker-card .skills{margin:0 0 8px}
+.worker-grid .worker-card .v9link{margin-top:auto;width:100%}
+.worker-grid .worker-card .primary{margin-top:0}
+.worker-top .v9link{width:40px;height:40px}
+.worker-top .verified{margin-left:auto;margin-right:8px}
